@@ -1,0 +1,15 @@
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+
+# Local-only (mock API + research live in other repos / folders)
+api/
+captures/
+PHIA_CONTEXT.md
+render.yaml
+
+# Secrets
+.env
+.env.*

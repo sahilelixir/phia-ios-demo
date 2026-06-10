@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PHIA_API_BASE_URL</key>
+	<string>https://phia-mock-backend.onrender.com</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UIUserInterfaceStyle</key>
+	<string>Light</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>GT-Super-Display-Light.ttf</string>
+		<string>GT-Super-Display-Light-Italic.ttf</string>
+		<string>PPNeueMontreal-Medium.ttf</string>
+		<string>PPNeueMontreal-Regular.ttf</string>
+	</array>
+</dict>
+</plist>
