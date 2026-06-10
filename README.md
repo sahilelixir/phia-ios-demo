@@ -1,14 +1,13 @@
 # Phia iOS Demo — Production-Grade Feed & Image Pipeline
 
-SwiftUI demo built for a [Phia](https://phia.com) iOS hiring pitch. It shows how a **client-side image and pagination architecture** can make the same CDN assets feel dramatically faster than a naive implementation.
-
-**Not a Phia clone.** Original UI inspired by their home feed, using **real `cdn.phia.com` product images** and a **mock API** with realistic latency.
+SwiftUI demo built for a [Phia](https://phia.com) iOS hiring pitch. It shows how a **client-side image and pagination architecture** can make the same CDN assets feel dramatically faster.
+using **real `cdn.phia.com` product images** and a **mock API** with realistic latency.
 
 | | |
 |---|---|
 | **Live API** | https://phia-mock-backend.onrender.com |
 | **Backend repo** | https://github.com/sahilelixir/phia-mock-backend |
-| **Ashby listing** | [Pitch Yourself @ Phia](https://jobs.ashbyhq.com/phia/d54a3c16-d4a1-4ed7-b551-af165e7fd16f) |
+
 
 ---
 
@@ -17,6 +16,8 @@ SwiftUI demo built for a [Phia](https://phia.com) iOS hiring pitch. It shows how
 Using the Phia app, product text (name, brand, price) often appears quickly, but **images lag** — gray skeletons for seconds while scrolling. Pagination can feel like everything loads at once while media never catches up.
 
 This demo isolates the **client-side fix**: same slow API + same CDN images, but with production patterns used by Pinterest, Instagram, etc.
+
+**📹 Full Comparison Video**: https://drive.google.com/file/d/174HwVAczPWNyqtzl-QPP90VaKk2BZmyd/view?usp=sharing
 
 ---
 
